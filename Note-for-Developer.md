@@ -1,0 +1,1 @@
+![](https://github.com/neuropoly/spinalcordtoolbox_web/blob/master/doc/system_design.pdf)
