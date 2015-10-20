@@ -5,6 +5,6 @@ To init the db from model.py use the autogenerate option, then upgread head.
 alembic revision --autogenerate  -m 'init_db'
 alembic upgrade head
 ```
-
-[[ARCHITECTURE]]
+# Topics
+[[iSCT ARCHITECTURE]]
 
