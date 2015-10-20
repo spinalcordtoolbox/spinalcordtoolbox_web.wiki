@@ -6,5 +6,5 @@ alembic revision --autogenerate  -m 'init_db'
 alembic upgrade head
 ```
 # Topics
-[[iSCT ARCHITECTURE]]
+* iSCT [[ARCHITECTURE]]
 
