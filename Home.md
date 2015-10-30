@@ -9,6 +9,7 @@ Welcome to the iSCT wiki!
 ### Code organization
 
 * [Architecture](https://github.com/neuropoly/spinalcordtoolbox_web/wiki/ARCHITECTURE)
+
 ##### Server Side
 - [Plugin_update](https://github.com/neuropoly/spinalcordtoolbox_web/wiki/ARCHITECTURE)
 - [Logging](https://github.com/neuropoly/spinalcordtoolbox_web/wiki/logging)
